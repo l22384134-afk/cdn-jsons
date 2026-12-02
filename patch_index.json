@@ -1,0 +1,5223 @@
+{
+  "files": [
+    {
+      "crc_xxhashct": 2797655951,
+      "filesize": 34952940,
+      "link": "files",
+      "path": "audio/audiostream/streams.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 871067419,
+      "filesize": 5567586,
+      "link": "files",
+      "path": "audio/samples/GENERIC.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2578437816,
+      "filesize": 138118,
+      "link": "files",
+      "path": "audio/samples/STEPS.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2021409431,
+      "filesize": 59340644,
+      "link": "files",
+      "path": "audio/samples/VEHICLE.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2418311018,
+      "filesize": 5187123,
+      "link": "files",
+      "path": "common.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 786343472,
+      "filesize": 1378959,
+      "link": "files",
+      "path": "gui.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3017557900,
+      "filesize": 241580,
+      "link": "files",
+      "path": "jsons/client-jsons.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2183416681,
+      "filesize": 13097956,
+      "link": "files",
+      "path": "mesh/br_accessories_01.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1251625708,
+      "filesize": 3783253,
+      "link": "files",
+      "path": "mesh/br_anim.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1096418613,
+      "filesize": 18194181,
+      "link": "files",
+      "path": "mesh/br_bp_events.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3818971911,
+      "filesize": 222302901,
+      "link": "files",
+      "path": "mesh/br_cars_01.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 995438369,
+      "filesize": 43638851,
+      "link": "files",
+      "path": "mesh/br_collision.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4223878756,
+      "filesize": 34973,
+      "link": "files",
+      "path": "mesh/br_common.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3182680839,
+      "filesize": 125080977,
+      "link": "files",
+      "path": "mesh/br_hotfix.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 491399067,
+      "filesize": 17131767,
+      "link": "files",
+      "path": "mesh/br_legacy_smp.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 859027985,
+      "filesize": 149815389,
+      "link": "files",
+      "path": "mesh/br_map_00.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1226609071,
+      "filesize": 175200062,
+      "link": "files",
+      "path": "mesh/br_map_01.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4076557529,
+      "filesize": 258959751,
+      "link": "files",
+      "path": "mesh/br_map_02.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2698145089,
+      "filesize": 24299498,
+      "link": "files",
+      "path": "mesh/br_racetrack.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1343706785,
+      "filesize": 124533662,
+      "link": "files",
+      "path": "mesh/br_skins_01.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 432927464,
+      "filesize": 691432,
+      "link": "files",
+      "path": "mesh/Event_BP23_tfs.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1319630646,
+      "filesize": 154074690,
+      "link": "files",
+      "path": "mesh/Level_Garel.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 938814524,
+      "filesize": 1612,
+      "link": "files",
+      "path": "mesh/Level_Garel_new.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 938814524,
+      "filesize": 1612,
+      "link": "files",
+      "path": "mesh/terrain.bpc",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2716622417,
+      "filesize": 81807,
+      "link": "files",
+      "path": "resources/images/accessories/img_10488.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 894068055,
+      "filesize": 76636,
+      "link": "files",
+      "path": "resources/images/accessories/img_10492.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 409638120,
+      "filesize": 148583,
+      "link": "files",
+      "path": "resources/images/accessories/img_10493.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3372230047,
+      "filesize": 103731,
+      "link": "files",
+      "path": "resources/images/accessories/img_10494.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1529999151,
+      "filesize": 107059,
+      "link": "files",
+      "path": "resources/images/accessories/img_10916.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 980324244,
+      "filesize": 115053,
+      "link": "files",
+      "path": "resources/images/accessories/img_11292.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3119530713,
+      "filesize": 90211,
+      "link": "files",
+      "path": "resources/images/accessories/img_11304.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3337061239,
+      "filesize": 149063,
+      "link": "files",
+      "path": "resources/images/accessories/img_11328.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1635575878,
+      "filesize": 104557,
+      "link": "files",
+      "path": "resources/images/accessories/img_14265.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1475772422,
+      "filesize": 130730,
+      "link": "files",
+      "path": "resources/images/accessories/img_14266.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1118291368,
+      "filesize": 133543,
+      "link": "files",
+      "path": "resources/images/accessories/img_14630.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 661125586,
+      "filesize": 128430,
+      "link": "files",
+      "path": "resources/images/accessories/img_14641.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4107014241,
+      "filesize": 130258,
+      "link": "files",
+      "path": "resources/images/accessories/img_14642.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1875997429,
+      "filesize": 112134,
+      "link": "files",
+      "path": "resources/images/accessories/img_14643.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2584042053,
+      "filesize": 80116,
+      "link": "files",
+      "path": "resources/images/accessories/img_14644.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3939065313,
+      "filesize": 145583,
+      "link": "files",
+      "path": "resources/images/accessories/img_14645.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2851644753,
+      "filesize": 136423,
+      "link": "files",
+      "path": "resources/images/accessories/img_14646.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2394576929,
+      "filesize": 150040,
+      "link": "files",
+      "path": "resources/images/accessories/img_14647.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1803647143,
+      "filesize": 153415,
+      "link": "files",
+      "path": "resources/images/accessories/img_14648.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 750828498,
+      "filesize": 127494,
+      "link": "files",
+      "path": "resources/images/accessories/img_14790.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2660040087,
+      "filesize": 134520,
+      "link": "files",
+      "path": "resources/images/accessories/img_14791.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2201347367,
+      "filesize": 162468,
+      "link": "files",
+      "path": "resources/images/accessories/img_15055.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1738676498,
+      "filesize": 80066,
+      "link": "files",
+      "path": "resources/images/accessories/img_15056.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4097408248,
+      "filesize": 108589,
+      "link": "files",
+      "path": "resources/images/accessories/img_15057.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3269442178,
+      "filesize": 97621,
+      "link": "files",
+      "path": "resources/images/accessories/img_15058.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3080936102,
+      "filesize": 127882,
+      "link": "files",
+      "path": "resources/images/accessories/img_15626.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3341505144,
+      "filesize": 116499,
+      "link": "files",
+      "path": "resources/images/accessories/img_15627.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2613831927,
+      "filesize": 151241,
+      "link": "files",
+      "path": "resources/images/accessories/img_15628.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3502602841,
+      "filesize": 85534,
+      "link": "files",
+      "path": "resources/images/accessories/img_15629.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3837064097,
+      "filesize": 141411,
+      "link": "files",
+      "path": "resources/images/accessories/img_15630.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2900562969,
+      "filesize": 69807,
+      "link": "files",
+      "path": "resources/images/accessories/img_15631.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2438358191,
+      "filesize": 101074,
+      "link": "files",
+      "path": "resources/images/accessories/img_15632.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2003785853,
+      "filesize": 101431,
+      "link": "files",
+      "path": "resources/images/accessories/img_15633.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 333543682,
+      "filesize": 131910,
+      "link": "files",
+      "path": "resources/images/accessories/img_15634.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1578133316,
+      "filesize": 80875,
+      "link": "files",
+      "path": "resources/images/accessories/img_15635.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2678317110,
+      "filesize": 112473,
+      "link": "files",
+      "path": "resources/images/accessories/img_15636.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1602602404,
+      "filesize": 118971,
+      "link": "files",
+      "path": "resources/images/accessories/img_15638.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3733853732,
+      "filesize": 179200,
+      "link": "files",
+      "path": "resources/images/accessories/img_16026.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3757057479,
+      "filesize": 136698,
+      "link": "files",
+      "path": "resources/images/accessories/img_16027.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1522400994,
+      "filesize": 226982,
+      "link": "files",
+      "path": "resources/images/accessories/img_16028.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3589895144,
+      "filesize": 136416,
+      "link": "files",
+      "path": "resources/images/accessories/img_16029.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3578768672,
+      "filesize": 100684,
+      "link": "files",
+      "path": "resources/images/accessories/img_16030.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 928560473,
+      "filesize": 143150,
+      "link": "files",
+      "path": "resources/images/accessories/img_16031.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3482013378,
+      "filesize": 78479,
+      "link": "files",
+      "path": "resources/images/accessories/img_16032.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1331621898,
+      "filesize": 70105,
+      "link": "files",
+      "path": "resources/images/accessories/img_16033.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1721994522,
+      "filesize": 87250,
+      "link": "files",
+      "path": "resources/images/accessories/img_16034.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1779807005,
+      "filesize": 185049,
+      "link": "files",
+      "path": "resources/images/accessories/img_16035.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 185338365,
+      "filesize": 169258,
+      "link": "files",
+      "path": "resources/images/accessories/img_1651.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1254996803,
+      "filesize": 120260,
+      "link": "files",
+      "path": "resources/images/accessories/img_1652.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3153216098,
+      "filesize": 188413,
+      "link": "files",
+      "path": "resources/images/accessories/img_1653.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2766403093,
+      "filesize": 136992,
+      "link": "files",
+      "path": "resources/images/accessories/img_16699.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3075878020,
+      "filesize": 109170,
+      "link": "files",
+      "path": "resources/images/accessories/img_17509.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 552480004,
+      "filesize": 163137,
+      "link": "files",
+      "path": "resources/images/accessories/img_17510.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2071283296,
+      "filesize": 65991,
+      "link": "files",
+      "path": "resources/images/accessories/img_1975.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3498511624,
+      "filesize": 214816,
+      "link": "files",
+      "path": "resources/images/accessories/img_1978.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3643824836,
+      "filesize": 120062,
+      "link": "files",
+      "path": "resources/images/accessories/img_1979.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3259394517,
+      "filesize": 295332,
+      "link": "files",
+      "path": "resources/images/accessories/img_1980.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 366834208,
+      "filesize": 150329,
+      "link": "files",
+      "path": "resources/images/accessories/img_1981.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3047370323,
+      "filesize": 98484,
+      "link": "files",
+      "path": "resources/images/accessories/img_1982.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2880041312,
+      "filesize": 266879,
+      "link": "files",
+      "path": "resources/images/accessories/img_1983.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2230452762,
+      "filesize": 181744,
+      "link": "files",
+      "path": "resources/images/accessories/img_1984.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 816384676,
+      "filesize": 424933,
+      "link": "files",
+      "path": "resources/images/accessories/img_1985.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1360040911,
+      "filesize": 81308,
+      "link": "files",
+      "path": "resources/images/accessories/img_1986.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 760526221,
+      "filesize": 102941,
+      "link": "files",
+      "path": "resources/images/accessories/img_1987.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1991112990,
+      "filesize": 257825,
+      "link": "files",
+      "path": "resources/images/accessories/img_1988.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3889707559,
+      "filesize": 187323,
+      "link": "files",
+      "path": "resources/images/accessories/img_1989.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2359180957,
+      "filesize": 223242,
+      "link": "files",
+      "path": "resources/images/accessories/img_1990.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2856368434,
+      "filesize": 144533,
+      "link": "files",
+      "path": "resources/images/accessories/img_1991.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2607425000,
+      "filesize": 171144,
+      "link": "files",
+      "path": "resources/images/accessories/img_1992.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2977606867,
+      "filesize": 116708,
+      "link": "files",
+      "path": "resources/images/accessories/img_1993.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4263545945,
+      "filesize": 246846,
+      "link": "files",
+      "path": "resources/images/accessories/img_1994.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 257981010,
+      "filesize": 145416,
+      "link": "files",
+      "path": "resources/images/accessories/img_1995.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3978834559,
+      "filesize": 101606,
+      "link": "files",
+      "path": "resources/images/accessories/img_1996.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4134731184,
+      "filesize": 143058,
+      "link": "files",
+      "path": "resources/images/accessories/img_1997.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3723832359,
+      "filesize": 59309,
+      "link": "files",
+      "path": "resources/images/accessories/img_1998.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4073816119,
+      "filesize": 250890,
+      "link": "files",
+      "path": "resources/images/accessories/img_1999.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 881917969,
+      "filesize": 309493,
+      "link": "files",
+      "path": "resources/images/accessories/img_2000.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4170843285,
+      "filesize": 71469,
+      "link": "files",
+      "path": "resources/images/accessories/img_2001.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2346561178,
+      "filesize": 223397,
+      "link": "files",
+      "path": "resources/images/accessories/img_2002.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3849741955,
+      "filesize": 99969,
+      "link": "files",
+      "path": "resources/images/accessories/img_2003.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 587012078,
+      "filesize": 201987,
+      "link": "files",
+      "path": "resources/images/accessories/img_2004.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 161435146,
+      "filesize": 56202,
+      "link": "files",
+      "path": "resources/images/accessories/img_2005.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3378297259,
+      "filesize": 206940,
+      "link": "files",
+      "path": "resources/images/accessories/img_2006.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3143975429,
+      "filesize": 263534,
+      "link": "files",
+      "path": "resources/images/accessories/img_2007.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2959558085,
+      "filesize": 142224,
+      "link": "files",
+      "path": "resources/images/accessories/img_2008.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2171174900,
+      "filesize": 142108,
+      "link": "files",
+      "path": "resources/images/accessories/img_2655.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3392821557,
+      "filesize": 127432,
+      "link": "files",
+      "path": "resources/images/accessories/img_2656.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1575038122,
+      "filesize": 36999,
+      "link": "files",
+      "path": "resources/images/accessories/img_2657.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1506678587,
+      "filesize": 83042,
+      "link": "files",
+      "path": "resources/images/accessories/img_31949.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1305678011,
+      "filesize": 189504,
+      "link": "files",
+      "path": "resources/images/accessories/img_31961.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2916209143,
+      "filesize": 101935,
+      "link": "files",
+      "path": "resources/images/accessories/img_31962.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 433499464,
+      "filesize": 97505,
+      "link": "files",
+      "path": "resources/images/accessories/img_31963.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1190333038,
+      "filesize": 75466,
+      "link": "files",
+      "path": "resources/images/accessories/img_31964.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1336326112,
+      "filesize": 66012,
+      "link": "files",
+      "path": "resources/images/accessories/img_31965.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2530350463,
+      "filesize": 113185,
+      "link": "files",
+      "path": "resources/images/accessories/img_31966.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2957818585,
+      "filesize": 101864,
+      "link": "files",
+      "path": "resources/images/accessories/img_31967.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3416670199,
+      "filesize": 97986,
+      "link": "files",
+      "path": "resources/images/accessories/img_31969.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2479182610,
+      "filesize": 151841,
+      "link": "files",
+      "path": "resources/images/accessories/img_31970.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1799466839,
+      "filesize": 102610,
+      "link": "files",
+      "path": "resources/images/accessories/img_32129.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 603427750,
+      "filesize": 135248,
+      "link": "files",
+      "path": "resources/images/accessories/img_32130.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2726180134,
+      "filesize": 54436,
+      "link": "files",
+      "path": "resources/images/accessories/img_32131.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2124137893,
+      "filesize": 66810,
+      "link": "files",
+      "path": "resources/images/accessories/img_32132.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1851519796,
+      "filesize": 149933,
+      "link": "files",
+      "path": "resources/images/accessories/img_32133.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 270716942,
+      "filesize": 104629,
+      "link": "files",
+      "path": "resources/images/accessories/img_32134.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1118083591,
+      "filesize": 96997,
+      "link": "files",
+      "path": "resources/images/accessories/img_32135.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2059022830,
+      "filesize": 96684,
+      "link": "files",
+      "path": "resources/images/accessories/img_32136.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1876320936,
+      "filesize": 97446,
+      "link": "files",
+      "path": "resources/images/accessories/img_32137.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3201802572,
+      "filesize": 126329,
+      "link": "files",
+      "path": "resources/images/accessories/img_32138.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1490898737,
+      "filesize": 53013,
+      "link": "files",
+      "path": "resources/images/accessories/img_32139.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1049046618,
+      "filesize": 156357,
+      "link": "files",
+      "path": "resources/images/accessories/img_4372.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1383134300,
+      "filesize": 65425,
+      "link": "files",
+      "path": "resources/images/accessories/img_4542.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 365211116,
+      "filesize": 41084,
+      "link": "files",
+      "path": "resources/images/accessories/img_4543.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3759582664,
+      "filesize": 140238,
+      "link": "files",
+      "path": "resources/images/accessories/img_4544.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1013734867,
+      "filesize": 57747,
+      "link": "files",
+      "path": "resources/images/accessories/img_4545.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 701073671,
+      "filesize": 204151,
+      "link": "files",
+      "path": "resources/images/accessories/img_4546.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1673268743,
+      "filesize": 169600,
+      "link": "files",
+      "path": "resources/images/accessories/img_4547.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3408985350,
+      "filesize": 92821,
+      "link": "files",
+      "path": "resources/images/accessories/img_4548.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 700395023,
+      "filesize": 152646,
+      "link": "files",
+      "path": "resources/images/accessories/img_4549.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 638141865,
+      "filesize": 97474,
+      "link": "files",
+      "path": "resources/images/accessories/img_4550.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2497506581,
+      "filesize": 84236,
+      "link": "files",
+      "path": "resources/images/accessories/img_4699.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 278439693,
+      "filesize": 169143,
+      "link": "files",
+      "path": "resources/images/accessories/img_4700.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2734045636,
+      "filesize": 109700,
+      "link": "files",
+      "path": "resources/images/accessories/img_4701.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3196517851,
+      "filesize": 128720,
+      "link": "files",
+      "path": "resources/images/accessories/img_4702.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1113179719,
+      "filesize": 111764,
+      "link": "files",
+      "path": "resources/images/accessories/img_4859.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 166317784,
+      "filesize": 126191,
+      "link": "files",
+      "path": "resources/images/accessories/img_4860.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1640393749,
+      "filesize": 87937,
+      "link": "files",
+      "path": "resources/images/accessories/img_4861.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2270200583,
+      "filesize": 108436,
+      "link": "files",
+      "path": "resources/images/accessories/img_4862.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1478167824,
+      "filesize": 118374,
+      "link": "files",
+      "path": "resources/images/accessories/img_4863.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 779577592,
+      "filesize": 97391,
+      "link": "files",
+      "path": "resources/images/accessories/img_4864.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3786841214,
+      "filesize": 55923,
+      "link": "files",
+      "path": "resources/images/accessories/img_676.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4060758457,
+      "filesize": 134096,
+      "link": "files",
+      "path": "resources/images/accessories/img_677.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 359825732,
+      "filesize": 187020,
+      "link": "files",
+      "path": "resources/images/accessories/img_7712.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1208636157,
+      "filesize": 127287,
+      "link": "files",
+      "path": "resources/images/accessories/img_7727.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2179169806,
+      "filesize": 154571,
+      "link": "files",
+      "path": "resources/images/accessories/img_7729.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2034050169,
+      "filesize": 191143,
+      "link": "files",
+      "path": "resources/images/accessories/img_791.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2989458321,
+      "filesize": 114035,
+      "link": "files",
+      "path": "resources/images/accessories/img_792.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2107958659,
+      "filesize": 740105,
+      "link": "files",
+      "path": "resources/images/accessories/img_baseballbackpack.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2870796411,
+      "filesize": 193036,
+      "link": "files",
+      "path": "resources/images/accessories/img_cyberbackpack_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4024816648,
+      "filesize": 163324,
+      "link": "files",
+      "path": "resources/images/accessories/img_cyberglasses_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1513825772,
+      "filesize": 232359,
+      "link": "files",
+      "path": "resources/images/accessories/img_gasmask_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1070809018,
+      "filesize": 195233,
+      "link": "files",
+      "path": "resources/images/accessories/img_winstick.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 186462698,
+      "filesize": 810022,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_auto_case.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3231131697,
+      "filesize": 871181,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_bomj_daily_case.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3332181705,
+      "filesize": 2259901,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_bonus_case.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2057308345,
+      "filesize": 2475804,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_bp.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2740900544,
+      "filesize": 4055610,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_cases_banner.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2697665596,
+      "filesize": 299290,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_christmas_tree.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2214425458,
+      "filesize": 584540,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_christmas_tree_purchase_prizes.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1424095516,
+      "filesize": 2559348,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_collab_autumn.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1526011391,
+      "filesize": 89102,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_collab_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1372352707,
+      "filesize": 679725,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_craft.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1960390364,
+      "filesize": 799552,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_default_case.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1650496311,
+      "filesize": 1792028,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3765706031,
+      "filesize": 866762,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2730970651,
+      "filesize": 986372,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3207074152,
+      "filesize": 986372,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2068627884,
+      "filesize": 813514,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event4.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3638802463,
+      "filesize": 1015520,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event5.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3712355465,
+      "filesize": 857153,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event6.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 811004086,
+      "filesize": 663773,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event7.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3261371160,
+      "filesize": 655723,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event8.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 870856959,
+      "filesize": 655723,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event9.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1134431889,
+      "filesize": 905988,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_event_clicker.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 820207135,
+      "filesize": 168382,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_halloween.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3017695053,
+      "filesize": 229086,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_host_gifts.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2545966922,
+      "filesize": 2450915,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_host_machine.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2718644897,
+      "filesize": 841572,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_marketplace.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2296710221,
+      "filesize": 90518,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_9_may.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3736922253,
+      "filesize": 28360,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_9_may_tile.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1154362862,
+      "filesize": 32599,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_9_may_tile_selected.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 274353296,
+      "filesize": 2735659,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_birthday.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2134933962,
+      "filesize": 1015,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_birthday_tile.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3770157850,
+      "filesize": 2341,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_birthday_tile_selected.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2432762238,
+      "filesize": 676,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_halloween_choose_tile_borders.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 575813069,
+      "filesize": 369,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_halloween_lobby_item.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1137305009,
+      "filesize": 14527,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_ice.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 177401776,
+      "filesize": 15658,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_ice_selected_item.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2517546119,
+      "filesize": 311577,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_new_year.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2865230744,
+      "filesize": 775474,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_mini_game_events_new_year_additional.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 522997706,
+      "filesize": 242456,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_rating.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1780300451,
+      "filesize": 336271,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_rating_event.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2075523473,
+      "filesize": 44705,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_return_calendar.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 879450797,
+      "filesize": 120539,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_season_calendar.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 492571265,
+      "filesize": 986382,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_season_case.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1812086069,
+      "filesize": 728167,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_special_case.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1710605375,
+      "filesize": 3070973,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_start_screen.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2619425870,
+      "filesize": 1336234,
+      "link": "files",
+      "path": "resources/images/backgrounds/bg_tele2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3227115354,
+      "filesize": 155824,
+      "link": "files",
+      "path": "resources/images/components/img_10000.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2007488545,
+      "filesize": 70707,
+      "link": "files",
+      "path": "resources/images/components/img_10001.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 953369456,
+      "filesize": 122399,
+      "link": "files",
+      "path": "resources/images/components/img_10002.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1783066421,
+      "filesize": 27834,
+      "link": "files",
+      "path": "resources/images/components/img_10059.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1926882620,
+      "filesize": 61538,
+      "link": "files",
+      "path": "resources/images/components/img_12301.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1278547313,
+      "filesize": 51376,
+      "link": "files",
+      "path": "resources/images/components/img_12302.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2405960543,
+      "filesize": 45767,
+      "link": "files",
+      "path": "resources/images/components/img_12303.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3925169928,
+      "filesize": 46741,
+      "link": "files",
+      "path": "resources/images/components/img_12304.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1879108193,
+      "filesize": 73690,
+      "link": "files",
+      "path": "resources/images/components/img_12306.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 597404277,
+      "filesize": 68989,
+      "link": "files",
+      "path": "resources/images/components/img_12307.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3890600313,
+      "filesize": 63296,
+      "link": "files",
+      "path": "resources/images/components/img_12308.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2448575857,
+      "filesize": 892099,
+      "link": "files",
+      "path": "resources/images/components/img_2649.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 935651893,
+      "filesize": 143230,
+      "link": "files",
+      "path": "resources/images/components/img_5270.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 841288060,
+      "filesize": 155195,
+      "link": "files",
+      "path": "resources/images/components/img_5271.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2167354311,
+      "filesize": 94146,
+      "link": "files",
+      "path": "resources/images/components/img_5272.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1473897204,
+      "filesize": 122630,
+      "link": "files",
+      "path": "resources/images/components/img_5273.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1152029179,
+      "filesize": 556635,
+      "link": "files",
+      "path": "resources/images/components/img_5274.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3620202051,
+      "filesize": 132781,
+      "link": "files",
+      "path": "resources/images/components/img_5275.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3152021138,
+      "filesize": 75841,
+      "link": "files",
+      "path": "resources/images/components/img_5278.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3583419293,
+      "filesize": 138416,
+      "link": "files",
+      "path": "resources/images/components/img_5280.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2053535382,
+      "filesize": 231489,
+      "link": "files",
+      "path": "resources/images/components/img_5281.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3942117139,
+      "filesize": 27552,
+      "link": "files",
+      "path": "resources/images/components/img_5283.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4012145496,
+      "filesize": 208081,
+      "link": "files",
+      "path": "resources/images/components/img_5284.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 675440615,
+      "filesize": 134883,
+      "link": "files",
+      "path": "resources/images/components/img_5285.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1080342294,
+      "filesize": 146158,
+      "link": "files",
+      "path": "resources/images/components/img_5286.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3132251076,
+      "filesize": 117486,
+      "link": "files",
+      "path": "resources/images/components/img_5287.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3523312900,
+      "filesize": 349894,
+      "link": "files",
+      "path": "resources/images/components/img_5288.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2480047447,
+      "filesize": 112058,
+      "link": "files",
+      "path": "resources/images/components/img_5289.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1483288632,
+      "filesize": 263137,
+      "link": "files",
+      "path": "resources/images/components/img_5291.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2795056078,
+      "filesize": 49929,
+      "link": "files",
+      "path": "resources/images/components/img_5292.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4073846439,
+      "filesize": 32224,
+      "link": "files",
+      "path": "resources/images/components/img_5822.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1790201655,
+      "filesize": 255983,
+      "link": "files",
+      "path": "resources/images/components/img_5826.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2644389077,
+      "filesize": 273953,
+      "link": "files",
+      "path": "resources/images/components/img_5828.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1119838759,
+      "filesize": 416268,
+      "link": "files",
+      "path": "resources/images/components/img_5830.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1404020073,
+      "filesize": 272485,
+      "link": "files",
+      "path": "resources/images/components/img_9960.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1981806754,
+      "filesize": 64481,
+      "link": "files",
+      "path": "resources/images/components/img_9964.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2932115656,
+      "filesize": 204008,
+      "link": "files",
+      "path": "resources/images/components/img_9966.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2745168008,
+      "filesize": 133608,
+      "link": "files",
+      "path": "resources/images/components/img_9969.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 849929771,
+      "filesize": 1158433,
+      "link": "files",
+      "path": "resources/images/components/img_9972.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2057089474,
+      "filesize": 378738,
+      "link": "files",
+      "path": "resources/images/components/img_9973.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2814280698,
+      "filesize": 299931,
+      "link": "files",
+      "path": "resources/images/components/img_9974.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3337017012,
+      "filesize": 425543,
+      "link": "files",
+      "path": "resources/images/components/img_9975.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4110561266,
+      "filesize": 288742,
+      "link": "files",
+      "path": "resources/images/components/img_9980.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4174357568,
+      "filesize": 72366,
+      "link": "files",
+      "path": "resources/images/components/img_9984.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2581353747,
+      "filesize": 110497,
+      "link": "files",
+      "path": "resources/images/components/img_9990.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3490442925,
+      "filesize": 208796,
+      "link": "files",
+      "path": "resources/images/components/img_9992.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2380437555,
+      "filesize": 103171,
+      "link": "files",
+      "path": "resources/images/components/img_9993.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 847486406,
+      "filesize": 213338,
+      "link": "files",
+      "path": "resources/images/components/img_9994.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3999342974,
+      "filesize": 201098,
+      "link": "files",
+      "path": "resources/images/components/img_9997.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 860416405,
+      "filesize": 139652,
+      "link": "files",
+      "path": "resources/images/components/img_9998.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2301035901,
+      "filesize": 244226,
+      "link": "files",
+      "path": "resources/images/components/img_9999.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1193572853,
+      "filesize": 1330,
+      "link": "files",
+      "path": "resources/images/icons/ic_acces.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 505657408,
+      "filesize": 1104,
+      "link": "files",
+      "path": "resources/images/icons/ic_all.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 667161980,
+      "filesize": 166523,
+      "link": "files",
+      "path": "resources/images/icons/ic_bpexp.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 722883291,
+      "filesize": 12123,
+      "link": "files",
+      "path": "resources/images/icons/ic_car_slot.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1587313568,
+      "filesize": 15923,
+      "link": "files",
+      "path": "resources/images/icons/ic_carlicense_b.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 473751013,
+      "filesize": 1690,
+      "link": "files",
+      "path": "resources/images/icons/ic_category_acc.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1718102790,
+      "filesize": 1768,
+      "link": "files",
+      "path": "resources/images/icons/ic_category_res.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2324000530,
+      "filesize": 1204,
+      "link": "files",
+      "path": "resources/images/icons/ic_category_skin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 932889464,
+      "filesize": 2107,
+      "link": "files",
+      "path": "resources/images/icons/ic_category_veh.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1561565024,
+      "filesize": 3619,
+      "link": "files",
+      "path": "resources/images/icons/ic_checklist.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2476104490,
+      "filesize": 663,
+      "link": "files",
+      "path": "resources/images/icons/ic_clothes.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3374903743,
+      "filesize": 25242,
+      "link": "files",
+      "path": "resources/images/icons/ic_coupon_free.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3505866100,
+      "filesize": 6147,
+      "link": "files",
+      "path": "resources/images/icons/ic_coupon_med.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2063965037,
+      "filesize": 26978,
+      "link": "files",
+      "path": "resources/images/icons/ic_coupon_sale.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1583510837,
+      "filesize": 25304,
+      "link": "files",
+      "path": "resources/images/icons/ic_coupon_x2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2407374458,
+      "filesize": 32959,
+      "link": "files",
+      "path": "resources/images/icons/ic_dust.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1311912141,
+      "filesize": 17473,
+      "link": "files",
+      "path": "resources/images/icons/ic_dust_res.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3664229016,
+      "filesize": 25143,
+      "link": "files",
+      "path": "resources/images/icons/ic_e_points.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2661923081,
+      "filesize": 12678,
+      "link": "files",
+      "path": "resources/images/icons/ic_event.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 670820080,
+      "filesize": 48672,
+      "link": "files",
+      "path": "resources/images/icons/ic_event_rewards.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1675413845,
+      "filesize": 33707,
+      "link": "files",
+      "path": "resources/images/icons/ic_event_upgrade.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2885770882,
+      "filesize": 668408,
+      "link": "files",
+      "path": "resources/images/icons/ic_exp.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2680893887,
+      "filesize": 3885,
+      "link": "files",
+      "path": "resources/images/icons/ic_family_coin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2561489835,
+      "filesize": 2345,
+      "link": "files",
+      "path": "resources/images/icons/ic_game.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2950113923,
+      "filesize": 1898,
+      "link": "files",
+      "path": "resources/images/icons/ic_gear.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 332903026,
+      "filesize": 12638,
+      "link": "files",
+      "path": "resources/images/icons/ic_law_up.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2186594669,
+      "filesize": 6284,
+      "link": "files",
+      "path": "resources/images/icons/ic_license_all.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2584156445,
+      "filesize": 26101,
+      "link": "files",
+      "path": "resources/images/icons/ic_logo_collab_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1927636429,
+      "filesize": 6425,
+      "link": "files",
+      "path": "resources/images/icons/ic_menu_event.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4155528764,
+      "filesize": 58018,
+      "link": "files",
+      "path": "resources/images/icons/ic_military_pass.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1309987050,
+      "filesize": 393,
+      "link": "files",
+      "path": "resources/images/icons/ic_others.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 980417354,
+      "filesize": 3733,
+      "link": "files",
+      "path": "resources/images/icons/ic_pack.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2227253275,
+      "filesize": 6934,
+      "link": "files",
+      "path": "resources/images/icons/ic_powers.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4183492953,
+      "filesize": 558941,
+      "link": "files",
+      "path": "resources/images/icons/ic_prize_bc.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1714457394,
+      "filesize": 463583,
+      "link": "files",
+      "path": "resources/images/icons/ic_prize_money.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1285318607,
+      "filesize": 2648,
+      "link": "files",
+      "path": "resources/images/icons/ic_return_calendar.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4265766496,
+      "filesize": 3592,
+      "link": "files",
+      "path": "resources/images/icons/ic_reward.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1072266411,
+      "filesize": 5554,
+      "link": "files",
+      "path": "resources/images/icons/ic_season_bp.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2645465389,
+      "filesize": 4405,
+      "link": "files",
+      "path": "resources/images/icons/ic_season_calendar.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 651593182,
+      "filesize": 7037,
+      "link": "files",
+      "path": "resources/images/icons/ic_sub.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3202438626,
+      "filesize": 23677,
+      "link": "files",
+      "path": "resources/images/icons/ic_vip_gold.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1471034008,
+      "filesize": 35324,
+      "link": "files",
+      "path": "resources/images/icons/ic_vip_platinum.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1053921570,
+      "filesize": 36176,
+      "link": "files",
+      "path": "resources/images/icons/ic_vip_silver.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 231924372,
+      "filesize": 5186443,
+      "link": "files",
+      "path": "resources/images/meta.bin",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 613012369,
+      "filesize": 287881,
+      "link": "files",
+      "path": "resources/images/pictures/img_683.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1468580824,
+      "filesize": 274843,
+      "link": "files",
+      "path": "resources/images/pictures/img_asscomand.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1118686881,
+      "filesize": 416084,
+      "link": "files",
+      "path": "resources/images/pictures/img_aura.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2107958659,
+      "filesize": 740105,
+      "link": "files",
+      "path": "resources/images/pictures/img_baseballbackpack.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3750533015,
+      "filesize": 455674,
+      "link": "files",
+      "path": "resources/images/pictures/img_boomer.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3392969836,
+      "filesize": 417023,
+      "link": "files",
+      "path": "resources/images/pictures/img_bp_deluxe_car.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 709328152,
+      "filesize": 446447,
+      "link": "files",
+      "path": "resources/images/pictures/img_bp_left_ch.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2795278061,
+      "filesize": 58365,
+      "link": "files",
+      "path": "resources/images/pictures/img_bp_premium.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2651467275,
+      "filesize": 378311,
+      "link": "files",
+      "path": "resources/images/pictures/img_bp_right_ch.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3838588097,
+      "filesize": 33525,
+      "link": "files",
+      "path": "resources/images/pictures/img_bpofferimage.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2808745573,
+      "filesize": 1369700,
+      "link": "files",
+      "path": "resources/images/pictures/img_bugatti_chiron.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1193587776,
+      "filesize": 703910,
+      "link": "files",
+      "path": "resources/images/pictures/img_bugatti_mistral.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4183968539,
+      "filesize": 817689,
+      "link": "files",
+      "path": "resources/images/pictures/img_bugatti_veyron.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2016196509,
+      "filesize": 381762,
+      "link": "files",
+      "path": "resources/images/pictures/img_camrita.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 219036796,
+      "filesize": 253339,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_auto.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2519681349,
+      "filesize": 264359,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_bomj.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 435881035,
+      "filesize": 238057,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_daily.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3706983723,
+      "filesize": 245162,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3060608894,
+      "filesize": 281505,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4141236605,
+      "filesize": 286803,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1496557963,
+      "filesize": 363687,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event4.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 483138990,
+      "filesize": 293628,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event5.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2423609615,
+      "filesize": 458093,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event6.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2397601664,
+      "filesize": 424386,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event7.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3528099899,
+      "filesize": 432064,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event8.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1023268623,
+      "filesize": 418142,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_event9.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2845881177,
+      "filesize": 232967,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_special.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1602821640,
+      "filesize": 257764,
+      "link": "files",
+      "path": "resources/images/pictures/img_case_standart.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1571656610,
+      "filesize": 185281,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_banner.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 287075932,
+      "filesize": 61014,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_bonus_hint.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3408210297,
+      "filesize": 505078,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_hint_1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1066553930,
+      "filesize": 174817,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_hint_2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 427608154,
+      "filesize": 164711,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_hint_3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3831656562,
+      "filesize": 367288,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_hint_4.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3760848685,
+      "filesize": 323169,
+      "link": "files",
+      "path": "resources/images/pictures/img_cases_right_image.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3057930528,
+      "filesize": 218886,
+      "link": "files",
+      "path": "resources/images/pictures/img_christmas_tree_four.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2268380357,
+      "filesize": 245528,
+      "link": "files",
+      "path": "resources/images/pictures/img_christmas_tree_one.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1861097143,
+      "filesize": 202302,
+      "link": "files",
+      "path": "resources/images/pictures/img_christmas_tree_three.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3779026881,
+      "filesize": 228269,
+      "link": "files",
+      "path": "resources/images/pictures/img_christmas_tree_two.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 766470875,
+      "filesize": 676950,
+      "link": "files",
+      "path": "resources/images/pictures/img_collab_tanpin_banner.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3711186029,
+      "filesize": 119025,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_banner_vip_1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 37817516,
+      "filesize": 186613,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_banner_vip_2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4114641310,
+      "filesize": 134608,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_1_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3963750236,
+      "filesize": 168416,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_2_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4178364256,
+      "filesize": 145541,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_3_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3851208881,
+      "filesize": 186818,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_4_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1902749999,
+      "filesize": 138235,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_5_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3901889813,
+      "filesize": 147544,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_6_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2236273801,
+      "filesize": 133481,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_7_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1099244105,
+      "filesize": 182896,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_8_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 70469789,
+      "filesize": 150656,
+      "link": "files",
+      "path": "resources/images/pictures/img_craft_tutor_9_ru.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2870796411,
+      "filesize": 193036,
+      "link": "files",
+      "path": "resources/images/pictures/img_cyberbackpack_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 31205571,
+      "filesize": 212102,
+      "link": "files",
+      "path": "resources/images/pictures/img_cybergirl_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4024816648,
+      "filesize": 163324,
+      "link": "files",
+      "path": "resources/images/pictures/img_cyberglasses_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2418006221,
+      "filesize": 236460,
+      "link": "files",
+      "path": "resources/images/pictures/img_cyberman_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1833906329,
+      "filesize": 22187,
+      "link": "files",
+      "path": "resources/images/pictures/img_daily_tasks.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1709152938,
+      "filesize": 226073,
+      "link": "files",
+      "path": "resources/images/pictures/img_divagolf.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1559839059,
+      "filesize": 636737,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_affluent.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3921752670,
+      "filesize": 551345,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_beginning.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1778907680,
+      "filesize": 817797,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_billionaire.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 408897683,
+      "filesize": 728250,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_magnate.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1970660483,
+      "filesize": 652584,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_millionaire.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 881633873,
+      "filesize": 918164,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_oligarch.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1349998255,
+      "filesize": 729942,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_prosperous.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2746834411,
+      "filesize": 604632,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_rich.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2676945050,
+      "filesize": 577672,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_successful.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2943233659,
+      "filesize": 634922,
+      "link": "files",
+      "path": "resources/images/pictures/img_donate_bear_wealthy.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 97376602,
+      "filesize": 414794,
+      "link": "files",
+      "path": "resources/images/pictures/img_elegant.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4098407958,
+      "filesize": 13234,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_clicker_tap.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2587986558,
+      "filesize": 305319,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_grade_1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2342066274,
+      "filesize": 280952,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_grade_2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3913570243,
+      "filesize": 328028,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_grade_3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2630658991,
+      "filesize": 13040,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_res.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2074644249,
+      "filesize": 38661,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_res_cases.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1307183237,
+      "filesize": 70506,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_tutorial_1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3174942883,
+      "filesize": 148231,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_tutorial_2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2112844634,
+      "filesize": 77068,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_tutorial_3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 711224669,
+      "filesize": 126272,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_tutorial_4.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3520588246,
+      "filesize": 211836,
+      "link": "files",
+      "path": "resources/images/pictures/img_event_tutorial_5.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1981767304,
+      "filesize": 395966,
+      "link": "files",
+      "path": "resources/images/pictures/img_final_reward.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1800646297,
+      "filesize": 11965,
+      "link": "files",
+      "path": "resources/images/pictures/img_fiter_daily.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1484944117,
+      "filesize": 21900,
+      "link": "files",
+      "path": "resources/images/pictures/img_fiter_weekly.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1513825772,
+      "filesize": 232359,
+      "link": "files",
+      "path": "resources/images/pictures/img_gasmask_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 386127125,
+      "filesize": 50601,
+      "link": "files",
+      "path": "resources/images/pictures/img_gold_vip.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4005894893,
+      "filesize": 34385,
+      "link": "files",
+      "path": "resources/images/pictures/img_host_machine_four.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 847686608,
+      "filesize": 2842,
+      "link": "files",
+      "path": "resources/images/pictures/img_host_machine_one.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3884915799,
+      "filesize": 26194,
+      "link": "files",
+      "path": "resources/images/pictures/img_host_machine_three.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 814947875,
+      "filesize": 9730,
+      "link": "files",
+      "path": "resources/images/pictures/img_host_machine_two.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2160073405,
+      "filesize": 627633,
+      "link": "files",
+      "path": "resources/images/pictures/img_koenigsegg_regera.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1558533847,
+      "filesize": 770145,
+      "link": "files",
+      "path": "resources/images/pictures/img_la_ferrari.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1865496933,
+      "filesize": 20005,
+      "link": "files",
+      "path": "resources/images/pictures/img_logo_br_big.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 459802317,
+      "filesize": 17954,
+      "link": "files",
+      "path": "resources/images/pictures/img_lvlofferimage.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2973367019,
+      "filesize": 113360,
+      "link": "files",
+      "path": "resources/images/pictures/img_minigame_0.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3796176907,
+      "filesize": 396901,
+      "link": "files",
+      "path": "resources/images/pictures/img_minigame_1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2794790113,
+      "filesize": 429579,
+      "link": "files",
+      "path": "resources/images/pictures/img_minigame_2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1530934961,
+      "filesize": 283501,
+      "link": "files",
+      "path": "resources/images/pictures/img_minigame_3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1186662897,
+      "filesize": 167098,
+      "link": "files",
+      "path": "resources/images/pictures/img_minigame_4.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1222870933,
+      "filesize": 196327,
+      "link": "files",
+      "path": "resources/images/pictures/img_offer_split.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3229088909,
+      "filesize": 23092,
+      "link": "files",
+      "path": "resources/images/pictures/img_offerimage.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4131575114,
+      "filesize": 536343,
+      "link": "files",
+      "path": "resources/images/pictures/img_panel_info_dawn_eye.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2588423366,
+      "filesize": 375602,
+      "link": "files",
+      "path": "resources/images/pictures/img_panel_info_quadruple_dawn_eye.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1349948536,
+      "filesize": 144849,
+      "link": "files",
+      "path": "resources/images/pictures/img_panel_info_quadruple_shooting_range.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 775658139,
+      "filesize": 195023,
+      "link": "files",
+      "path": "resources/images/pictures/img_panel_info_shooting_range.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 747189394,
+      "filesize": 68067,
+      "link": "files",
+      "path": "resources/images/pictures/img_platinum_vip.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2744533321,
+      "filesize": 1329968,
+      "link": "files",
+      "path": "resources/images/pictures/img_porsche_911.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 408558887,
+      "filesize": 297176,
+      "link": "files",
+      "path": "resources/images/pictures/img_punker_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3636276019,
+      "filesize": 491057,
+      "link": "files",
+      "path": "resources/images/pictures/img_radial_tutorial_01.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 20518385,
+      "filesize": 435813,
+      "link": "files",
+      "path": "resources/images/pictures/img_radial_tutorial_02.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3531630998,
+      "filesize": 456548,
+      "link": "files",
+      "path": "resources/images/pictures/img_radial_tutorial_03.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2918982620,
+      "filesize": 301328,
+      "link": "files",
+      "path": "resources/images/pictures/img_return_pack.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1630612758,
+      "filesize": 27830,
+      "link": "files",
+      "path": "resources/images/pictures/img_silver_vip.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 914131676,
+      "filesize": 112334,
+      "link": "files",
+      "path": "resources/images/pictures/img_split_deluxe_car.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2106132776,
+      "filesize": 395157,
+      "link": "files",
+      "path": "resources/images/pictures/img_taigan.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2416823801,
+      "filesize": 277816,
+      "link": "files",
+      "path": "resources/images/pictures/img_tele2_camaro.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 703911820,
+      "filesize": 403562,
+      "link": "files",
+      "path": "resources/images/pictures/img_tele2_honda.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 518367712,
+      "filesize": 294298,
+      "link": "files",
+      "path": "resources/images/pictures/img_tele2_impala.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2874508554,
+      "filesize": 297860,
+      "link": "files",
+      "path": "resources/images/pictures/img_tele2_nissan.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1807275848,
+      "filesize": 292602,
+      "link": "files",
+      "path": "resources/images/pictures/img_tele2_peugeot.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4155538440,
+      "filesize": 107178,
+      "link": "files",
+      "path": "resources/images/pictures/img_tele2_sim.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4266110630,
+      "filesize": 728258,
+      "link": "files",
+      "path": "resources/images/pictures/img_tesla_cybertruck.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2008110874,
+      "filesize": 90477,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_1.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2071667549,
+      "filesize": 235272,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_2.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 649731818,
+      "filesize": 284632,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_3.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3729587126,
+      "filesize": 289639,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_4.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2999012152,
+      "filesize": 260192,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_5.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3786209380,
+      "filesize": 253934,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_6.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1991772667,
+      "filesize": 289321,
+      "link": "files",
+      "path": "resources/images/pictures/img_training_chase_7.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2751083364,
+      "filesize": 73284,
+      "link": "files",
+      "path": "resources/images/pictures/img_unique_tasks.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1070809018,
+      "filesize": 195233,
+      "link": "files",
+      "path": "resources/images/pictures/img_winstick.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1207783612,
+      "filesize": 101796,
+      "link": "files",
+      "path": "resources/images/skins/img_5500001.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3570797174,
+      "filesize": 93121,
+      "link": "files",
+      "path": "resources/images/skins/img_5500002.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1802724005,
+      "filesize": 94265,
+      "link": "files",
+      "path": "resources/images/skins/img_5500003.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3998425308,
+      "filesize": 83094,
+      "link": "files",
+      "path": "resources/images/skins/img_5500004.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2426553056,
+      "filesize": 98143,
+      "link": "files",
+      "path": "resources/images/skins/img_5500005.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3289735171,
+      "filesize": 72237,
+      "link": "files",
+      "path": "resources/images/skins/img_5500006.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4288184072,
+      "filesize": 76344,
+      "link": "files",
+      "path": "resources/images/skins/img_5500007.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 195180533,
+      "filesize": 73261,
+      "link": "files",
+      "path": "resources/images/skins/img_5500008.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1082584721,
+      "filesize": 84931,
+      "link": "files",
+      "path": "resources/images/skins/img_5500009.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3182900590,
+      "filesize": 81600,
+      "link": "files",
+      "path": "resources/images/skins/img_5500020.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3046482259,
+      "filesize": 79167,
+      "link": "files",
+      "path": "resources/images/skins/img_5500021.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2915372594,
+      "filesize": 67424,
+      "link": "files",
+      "path": "resources/images/skins/img_5500022.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1641575435,
+      "filesize": 94671,
+      "link": "files",
+      "path": "resources/images/skins/img_5500023.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1796602835,
+      "filesize": 75565,
+      "link": "files",
+      "path": "resources/images/skins/img_5500024.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3651193180,
+      "filesize": 94284,
+      "link": "files",
+      "path": "resources/images/skins/img_5500025.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4266718603,
+      "filesize": 81507,
+      "link": "files",
+      "path": "resources/images/skins/img_5500026.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2334720842,
+      "filesize": 79436,
+      "link": "files",
+      "path": "resources/images/skins/img_5500027.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2253535682,
+      "filesize": 89279,
+      "link": "files",
+      "path": "resources/images/skins/img_5500028.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1349593828,
+      "filesize": 71773,
+      "link": "files",
+      "path": "resources/images/skins/img_5500029.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 512342109,
+      "filesize": 81191,
+      "link": "files",
+      "path": "resources/images/skins/img_5882.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 930797184,
+      "filesize": 95783,
+      "link": "files",
+      "path": "resources/images/skins/img_5883.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3143302584,
+      "filesize": 101496,
+      "link": "files",
+      "path": "resources/images/skins/img_5884.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 812675288,
+      "filesize": 61485,
+      "link": "files",
+      "path": "resources/images/skins/img_5885.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3078917090,
+      "filesize": 98266,
+      "link": "files",
+      "path": "resources/images/skins/img_5886.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2339862841,
+      "filesize": 85677,
+      "link": "files",
+      "path": "resources/images/skins/img_5887.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 463315138,
+      "filesize": 89090,
+      "link": "files",
+      "path": "resources/images/skins/img_5888.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4241682472,
+      "filesize": 100952,
+      "link": "files",
+      "path": "resources/images/skins/img_5889.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 249327133,
+      "filesize": 91559,
+      "link": "files",
+      "path": "resources/images/skins/img_5890.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3903850595,
+      "filesize": 96276,
+      "link": "files",
+      "path": "resources/images/skins/img_5891.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 43397607,
+      "filesize": 83898,
+      "link": "files",
+      "path": "resources/images/skins/img_5892.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3874028436,
+      "filesize": 90909,
+      "link": "files",
+      "path": "resources/images/skins/img_5893.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2276625907,
+      "filesize": 78322,
+      "link": "files",
+      "path": "resources/images/skins/img_5894.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1955356171,
+      "filesize": 72229,
+      "link": "files",
+      "path": "resources/images/skins/img_5895.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2157842894,
+      "filesize": 82370,
+      "link": "files",
+      "path": "resources/images/skins/img_5896.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1214249396,
+      "filesize": 87578,
+      "link": "files",
+      "path": "resources/images/skins/img_5897.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1560476684,
+      "filesize": 88638,
+      "link": "files",
+      "path": "resources/images/skins/img_5898.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1977246888,
+      "filesize": 104069,
+      "link": "files",
+      "path": "resources/images/skins/img_5899.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3534268261,
+      "filesize": 99180,
+      "link": "files",
+      "path": "resources/images/skins/img_5900.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1036224961,
+      "filesize": 76502,
+      "link": "files",
+      "path": "resources/images/skins/img_5901.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 489668658,
+      "filesize": 73588,
+      "link": "files",
+      "path": "resources/images/skins/img_5902.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2610178089,
+      "filesize": 74582,
+      "link": "files",
+      "path": "resources/images/skins/img_5903.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2860961072,
+      "filesize": 80770,
+      "link": "files",
+      "path": "resources/images/skins/img_6837.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3935733228,
+      "filesize": 88375,
+      "link": "files",
+      "path": "resources/images/skins/img_6838.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 341238897,
+      "filesize": 74993,
+      "link": "files",
+      "path": "resources/images/skins/img_6839.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 535117433,
+      "filesize": 90658,
+      "link": "files",
+      "path": "resources/images/skins/img_6840.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 524480126,
+      "filesize": 69747,
+      "link": "files",
+      "path": "resources/images/skins/img_6841.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3884527749,
+      "filesize": 79203,
+      "link": "files",
+      "path": "resources/images/skins/img_6842.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 495545486,
+      "filesize": 74653,
+      "link": "files",
+      "path": "resources/images/skins/img_6843.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4190967397,
+      "filesize": 96795,
+      "link": "files",
+      "path": "resources/images/skins/img_6858.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3555602471,
+      "filesize": 102449,
+      "link": "files",
+      "path": "resources/images/skins/img_6859.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3066041411,
+      "filesize": 108197,
+      "link": "files",
+      "path": "resources/images/skins/img_6860.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3105306268,
+      "filesize": 103570,
+      "link": "files",
+      "path": "resources/images/skins/img_6861.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1991436272,
+      "filesize": 84170,
+      "link": "files",
+      "path": "resources/images/skins/img_6862.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3776300225,
+      "filesize": 80136,
+      "link": "files",
+      "path": "resources/images/skins/img_6863.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1413315815,
+      "filesize": 83661,
+      "link": "files",
+      "path": "resources/images/skins/img_6864.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1320946505,
+      "filesize": 106373,
+      "link": "files",
+      "path": "resources/images/skins/img_6865.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 689152426,
+      "filesize": 71281,
+      "link": "files",
+      "path": "resources/images/skins/img_6866.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1986529515,
+      "filesize": 103823,
+      "link": "files",
+      "path": "resources/images/skins/img_6867.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 319255301,
+      "filesize": 72069,
+      "link": "files",
+      "path": "resources/images/skins/img_6868.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3961797968,
+      "filesize": 91327,
+      "link": "files",
+      "path": "resources/images/skins/img_6869.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4036948173,
+      "filesize": 80320,
+      "link": "files",
+      "path": "resources/images/skins/img_6870.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 713564173,
+      "filesize": 92665,
+      "link": "files",
+      "path": "resources/images/skins/img_6871.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 392103241,
+      "filesize": 87847,
+      "link": "files",
+      "path": "resources/images/skins/img_6872.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2765172145,
+      "filesize": 87538,
+      "link": "files",
+      "path": "resources/images/skins/img_6873.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1629793512,
+      "filesize": 77352,
+      "link": "files",
+      "path": "resources/images/skins/img_6874.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1908613267,
+      "filesize": 84171,
+      "link": "files",
+      "path": "resources/images/skins/img_6875.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3329066666,
+      "filesize": 98423,
+      "link": "files",
+      "path": "resources/images/skins/img_6876.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2086028286,
+      "filesize": 110836,
+      "link": "files",
+      "path": "resources/images/skins/img_6877.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 803188754,
+      "filesize": 78103,
+      "link": "files",
+      "path": "resources/images/skins/img_6878.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2127255277,
+      "filesize": 77717,
+      "link": "files",
+      "path": "resources/images/skins/img_6879.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3355206612,
+      "filesize": 103009,
+      "link": "files",
+      "path": "resources/images/skins/img_6880.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1637621537,
+      "filesize": 77901,
+      "link": "files",
+      "path": "resources/images/skins/img_6881.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3456598081,
+      "filesize": 108245,
+      "link": "files",
+      "path": "resources/images/skins/img_6885.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4087275786,
+      "filesize": 110958,
+      "link": "files",
+      "path": "resources/images/skins/img_6886.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2315393124,
+      "filesize": 71817,
+      "link": "files",
+      "path": "resources/images/skins/img_6887.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 214612840,
+      "filesize": 90282,
+      "link": "files",
+      "path": "resources/images/skins/img_6888.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1697021494,
+      "filesize": 71917,
+      "link": "files",
+      "path": "resources/images/skins/img_6889.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4032080991,
+      "filesize": 87831,
+      "link": "files",
+      "path": "resources/images/skins/img_6890.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1080504795,
+      "filesize": 82853,
+      "link": "files",
+      "path": "resources/images/skins/img_6891.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 798846654,
+      "filesize": 51724,
+      "link": "files",
+      "path": "resources/images/skins/img_6892.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 723870697,
+      "filesize": 80090,
+      "link": "files",
+      "path": "resources/images/skins/img_6893.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3261939957,
+      "filesize": 95752,
+      "link": "files",
+      "path": "resources/images/skins/img_6894.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2313008413,
+      "filesize": 68174,
+      "link": "files",
+      "path": "resources/images/skins/img_6895.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1012837332,
+      "filesize": 63010,
+      "link": "files",
+      "path": "resources/images/skins/img_6896.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1019584719,
+      "filesize": 78970,
+      "link": "files",
+      "path": "resources/images/skins/img_6897.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3555652853,
+      "filesize": 81634,
+      "link": "files",
+      "path": "resources/images/skins/img_6898.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2459224215,
+      "filesize": 73268,
+      "link": "files",
+      "path": "resources/images/skins/img_6899.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3031664010,
+      "filesize": 62129,
+      "link": "files",
+      "path": "resources/images/skins/img_6900.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3840066299,
+      "filesize": 79632,
+      "link": "files",
+      "path": "resources/images/skins/img_6901.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1337178846,
+      "filesize": 84702,
+      "link": "files",
+      "path": "resources/images/skins/img_6902.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3880480830,
+      "filesize": 76384,
+      "link": "files",
+      "path": "resources/images/skins/img_7770.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2544447203,
+      "filesize": 77419,
+      "link": "files",
+      "path": "resources/images/skins/img_7771.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 750383265,
+      "filesize": 84870,
+      "link": "files",
+      "path": "resources/images/skins/img_7772.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1367340382,
+      "filesize": 97601,
+      "link": "files",
+      "path": "resources/images/skins/img_7773.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3861602174,
+      "filesize": 84808,
+      "link": "files",
+      "path": "resources/images/skins/img_7774.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1468580824,
+      "filesize": 274843,
+      "link": "files",
+      "path": "resources/images/skins/img_asscomand.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 31205571,
+      "filesize": 212102,
+      "link": "files",
+      "path": "resources/images/skins/img_cybergirl_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2418006221,
+      "filesize": 236460,
+      "link": "files",
+      "path": "resources/images/skins/img_cyberman_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1709152938,
+      "filesize": 226073,
+      "link": "files",
+      "path": "resources/images/skins/img_divagolf.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2696321434,
+      "filesize": 118767,
+      "link": "files",
+      "path": "resources/images/vehicles/2371.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3628150944,
+      "filesize": 104094,
+      "link": "files",
+      "path": "resources/images/vehicles/2372.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3634550003,
+      "filesize": 97389,
+      "link": "files",
+      "path": "resources/images/vehicles/2373.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3017997820,
+      "filesize": 100684,
+      "link": "files",
+      "path": "resources/images/vehicles/2374.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 383278553,
+      "filesize": 98439,
+      "link": "files",
+      "path": "resources/images/vehicles/2375.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1251093347,
+      "filesize": 170274,
+      "link": "files",
+      "path": "resources/images/vehicles/2376.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1883563183,
+      "filesize": 103048,
+      "link": "files",
+      "path": "resources/images/vehicles/2395.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 504727059,
+      "filesize": 115717,
+      "link": "files",
+      "path": "resources/images/vehicles/2396.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4079343146,
+      "filesize": 132910,
+      "link": "files",
+      "path": "resources/images/vehicles/2397.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3934962583,
+      "filesize": 123875,
+      "link": "files",
+      "path": "resources/images/vehicles/2398.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 22077156,
+      "filesize": 88069,
+      "link": "files",
+      "path": "resources/images/vehicles/2399.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3133024072,
+      "filesize": 110194,
+      "link": "files",
+      "path": "resources/images/vehicles/2400.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4134040121,
+      "filesize": 93254,
+      "link": "files",
+      "path": "resources/images/vehicles/2401.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 691123194,
+      "filesize": 27022,
+      "link": "files",
+      "path": "resources/images/vehicles/2545.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2246482653,
+      "filesize": 23416,
+      "link": "files",
+      "path": "resources/images/vehicles/2549.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1218243962,
+      "filesize": 29083,
+      "link": "files",
+      "path": "resources/images/vehicles/2551.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 285813580,
+      "filesize": 30165,
+      "link": "files",
+      "path": "resources/images/vehicles/2570.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2952130791,
+      "filesize": 33912,
+      "link": "files",
+      "path": "resources/images/vehicles/2573.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2555983326,
+      "filesize": 27986,
+      "link": "files",
+      "path": "resources/images/vehicles/2597.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2773904147,
+      "filesize": 29384,
+      "link": "files",
+      "path": "resources/images/vehicles/2600.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3403024112,
+      "filesize": 21949,
+      "link": "files",
+      "path": "resources/images/vehicles/2619.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 688154137,
+      "filesize": 24137,
+      "link": "files",
+      "path": "resources/images/vehicles/2621.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3493582220,
+      "filesize": 26931,
+      "link": "files",
+      "path": "resources/images/vehicles/2625.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 479836799,
+      "filesize": 35321,
+      "link": "files",
+      "path": "resources/images/vehicles/2630.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3291992361,
+      "filesize": 38287,
+      "link": "files",
+      "path": "resources/images/vehicles/2631.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 76451863,
+      "filesize": 33405,
+      "link": "files",
+      "path": "resources/images/vehicles/2632.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4274682759,
+      "filesize": 30009,
+      "link": "files",
+      "path": "resources/images/vehicles/2633.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 393610204,
+      "filesize": 26048,
+      "link": "files",
+      "path": "resources/images/vehicles/429.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3697164187,
+      "filesize": 27945,
+      "link": "files",
+      "path": "resources/images/vehicles/445.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1408237988,
+      "filesize": 35342,
+      "link": "files",
+      "path": "resources/images/vehicles/463.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1824232258,
+      "filesize": 25972,
+      "link": "files",
+      "path": "resources/images/vehicles/507.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1336538176,
+      "filesize": 25255,
+      "link": "files",
+      "path": "resources/images/vehicles/543.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2743356586,
+      "filesize": 35599,
+      "link": "files",
+      "path": "resources/images/vehicles/545.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3675977973,
+      "filesize": 395940,
+      "link": "files",
+      "path": "resources/images/vehicles/560.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1880152195,
+      "filesize": 23877,
+      "link": "files",
+      "path": "resources/images/vehicles/602.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 96733768,
+      "filesize": 455861,
+      "link": "files",
+      "path": "resources/images/vehicles/670.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3422313022,
+      "filesize": 340687,
+      "link": "files",
+      "path": "resources/images/vehicles/671.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1238715859,
+      "filesize": 371528,
+      "link": "files",
+      "path": "resources/images/vehicles/672.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1592235501,
+      "filesize": 425098,
+      "link": "files",
+      "path": "resources/images/vehicles/673.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1057344128,
+      "filesize": 428801,
+      "link": "files",
+      "path": "resources/images/vehicles/674.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1319064879,
+      "filesize": 226136,
+      "link": "files",
+      "path": "resources/images/vehicles/675.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1498832919,
+      "filesize": 161417,
+      "link": "files",
+      "path": "resources/images/vehicles/ic_bpexp.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4171410415,
+      "filesize": 157073,
+      "link": "files",
+      "path": "resources/images/vehicles/img_2383.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2596251823,
+      "filesize": 138769,
+      "link": "files",
+      "path": "resources/images/vehicles/img_2392.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4040053687,
+      "filesize": 126486,
+      "link": "files",
+      "path": "resources/images/vehicles/img_2393.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 648149970,
+      "filesize": 133447,
+      "link": "files",
+      "path": "resources/images/vehicles/img_2561.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2523379872,
+      "filesize": 97602,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28654.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1050624991,
+      "filesize": 165162,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28655.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2438292312,
+      "filesize": 150259,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28656.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2391179435,
+      "filesize": 105298,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28657.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1487606865,
+      "filesize": 117321,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28658.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2080794807,
+      "filesize": 109929,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28659.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 60411147,
+      "filesize": 129729,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28660.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1806104116,
+      "filesize": 116138,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28661.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2138807673,
+      "filesize": 125201,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28662.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3779048524,
+      "filesize": 108981,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28663.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2096452867,
+      "filesize": 150153,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28672.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 152406144,
+      "filesize": 112308,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28673.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2195475239,
+      "filesize": 122649,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28674.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2166620547,
+      "filesize": 111071,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28675.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 715429569,
+      "filesize": 95096,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28676.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1109421708,
+      "filesize": 128049,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28677.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2194912487,
+      "filesize": 133602,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28678.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3458835086,
+      "filesize": 129568,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28679.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2545206890,
+      "filesize": 109344,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28680.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2345077111,
+      "filesize": 94253,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28681.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3807279871,
+      "filesize": 96569,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28682.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3550859993,
+      "filesize": 124448,
+      "link": "files",
+      "path": "resources/images/vehicles/img_28683.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1803224899,
+      "filesize": 144307,
+      "link": "files",
+      "path": "resources/images/vehicles/img_436.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1987037674,
+      "filesize": 135133,
+      "link": "files",
+      "path": "resources/images/vehicles/img_438.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3172235243,
+      "filesize": 143537,
+      "link": "files",
+      "path": "resources/images/vehicles/img_527.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 271265798,
+      "filesize": 116860,
+      "link": "files",
+      "path": "resources/images/vehicles/img_551.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1681499792,
+      "filesize": 164613,
+      "link": "files",
+      "path": "resources/images/vehicles/img_573.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3248322050,
+      "filesize": 144564,
+      "link": "files",
+      "path": "resources/images/vehicles/img_587.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1769317059,
+      "filesize": 121898,
+      "link": "files",
+      "path": "resources/images/vehicles/img_589.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 738183830,
+      "filesize": 115930,
+      "link": "files",
+      "path": "resources/images/vehicles/img_612.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 611108506,
+      "filesize": 137920,
+      "link": "files",
+      "path": "resources/images/vehicles/img_613.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3434658118,
+      "filesize": 98380,
+      "link": "files",
+      "path": "resources/images/vehicles/img_614.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1978267722,
+      "filesize": 126504,
+      "link": "files",
+      "path": "resources/images/vehicles/img_615.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4089818804,
+      "filesize": 119797,
+      "link": "files",
+      "path": "resources/images/vehicles/img_616.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3773727460,
+      "filesize": 131729,
+      "link": "files",
+      "path": "resources/images/vehicles/img_617.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2074838532,
+      "filesize": 97011,
+      "link": "files",
+      "path": "resources/images/vehicles/img_618.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4237880706,
+      "filesize": 127268,
+      "link": "files",
+      "path": "resources/images/vehicles/img_619.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2163753021,
+      "filesize": 138783,
+      "link": "files",
+      "path": "resources/images/vehicles/img_624.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 671363052,
+      "filesize": 125405,
+      "link": "files",
+      "path": "resources/images/vehicles/img_625.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2531853591,
+      "filesize": 209626,
+      "link": "files",
+      "path": "resources/images/vehicles/img_626.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2918540625,
+      "filesize": 96968,
+      "link": "files",
+      "path": "resources/images/vehicles/img_627.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 322807655,
+      "filesize": 121846,
+      "link": "files",
+      "path": "resources/images/vehicles/img_628.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2274482379,
+      "filesize": 102690,
+      "link": "files",
+      "path": "resources/images/vehicles/img_629.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 656869041,
+      "filesize": 125092,
+      "link": "files",
+      "path": "resources/images/vehicles/img_630.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3246828751,
+      "filesize": 123384,
+      "link": "files",
+      "path": "resources/images/vehicles/img_631.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1943096931,
+      "filesize": 149219,
+      "link": "files",
+      "path": "resources/images/vehicles/img_632.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2955241426,
+      "filesize": 179573,
+      "link": "files",
+      "path": "resources/images/vehicles/img_633.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3769906718,
+      "filesize": 168223,
+      "link": "files",
+      "path": "resources/images/vehicles/img_634.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2350747661,
+      "filesize": 119816,
+      "link": "files",
+      "path": "resources/images/vehicles/img_635.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3938680297,
+      "filesize": 105830,
+      "link": "files",
+      "path": "resources/images/vehicles/img_638.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2224446052,
+      "filesize": 112883,
+      "link": "files",
+      "path": "resources/images/vehicles/img_639.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 513288374,
+      "filesize": 107717,
+      "link": "files",
+      "path": "resources/images/vehicles/img_640.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3475812671,
+      "filesize": 162324,
+      "link": "files",
+      "path": "resources/images/vehicles/img_641.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2933895908,
+      "filesize": 131070,
+      "link": "files",
+      "path": "resources/images/vehicles/img_642.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2325003574,
+      "filesize": 130619,
+      "link": "files",
+      "path": "resources/images/vehicles/img_643.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2628349017,
+      "filesize": 141280,
+      "link": "files",
+      "path": "resources/images/vehicles/img_644.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2024748747,
+      "filesize": 111839,
+      "link": "files",
+      "path": "resources/images/vehicles/img_646.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3878483221,
+      "filesize": 135513,
+      "link": "files",
+      "path": "resources/images/vehicles/img_647.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1624217842,
+      "filesize": 101546,
+      "link": "files",
+      "path": "resources/images/vehicles/img_648.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4033464388,
+      "filesize": 162870,
+      "link": "files",
+      "path": "resources/images/vehicles/img_649.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 225631537,
+      "filesize": 99325,
+      "link": "files",
+      "path": "resources/images/vehicles/img_651.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3403950977,
+      "filesize": 164435,
+      "link": "files",
+      "path": "resources/images/vehicles/img_652.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1866740316,
+      "filesize": 123125,
+      "link": "files",
+      "path": "resources/images/vehicles/img_653.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2543584400,
+      "filesize": 132017,
+      "link": "files",
+      "path": "resources/images/vehicles/img_654.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 583664999,
+      "filesize": 96218,
+      "link": "files",
+      "path": "resources/images/vehicles/img_655.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3942729674,
+      "filesize": 138486,
+      "link": "files",
+      "path": "resources/images/vehicles/img_656.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3820121132,
+      "filesize": 143763,
+      "link": "files",
+      "path": "resources/images/vehicles/img_657.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 59635126,
+      "filesize": 186568,
+      "link": "files",
+      "path": "resources/images/vehicles/img_658.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 677719031,
+      "filesize": 120154,
+      "link": "files",
+      "path": "resources/images/vehicles/img_659.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2366825966,
+      "filesize": 115766,
+      "link": "files",
+      "path": "resources/images/vehicles/img_660.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2220841743,
+      "filesize": 140535,
+      "link": "files",
+      "path": "resources/images/vehicles/img_661.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1413315815,
+      "filesize": 83661,
+      "link": "files",
+      "path": "resources/images/vehicles/img_6864.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1519192211,
+      "filesize": 120230,
+      "link": "files",
+      "path": "resources/images/vehicles/img_739.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1253924200,
+      "filesize": 131675,
+      "link": "files",
+      "path": "resources/images/vehicles/img_740.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3694109099,
+      "filesize": 100224,
+      "link": "files",
+      "path": "resources/images/vehicles/img_741.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1667643266,
+      "filesize": 154653,
+      "link": "files",
+      "path": "resources/images/vehicles/img_742.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 596797797,
+      "filesize": 120370,
+      "link": "files",
+      "path": "resources/images/vehicles/img_743.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2542433335,
+      "filesize": 157372,
+      "link": "files",
+      "path": "resources/images/vehicles/img_744.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4010857894,
+      "filesize": 151707,
+      "link": "files",
+      "path": "resources/images/vehicles/img_745.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 720822883,
+      "filesize": 118930,
+      "link": "files",
+      "path": "resources/images/vehicles/img_746.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1325686509,
+      "filesize": 137481,
+      "link": "files",
+      "path": "resources/images/vehicles/img_747.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3625114514,
+      "filesize": 132522,
+      "link": "files",
+      "path": "resources/images/vehicles/img_748.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3641529110,
+      "filesize": 168322,
+      "link": "files",
+      "path": "resources/images/vehicles/img_749.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3206059363,
+      "filesize": 128903,
+      "link": "files",
+      "path": "resources/images/vehicles/img_750.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1929144866,
+      "filesize": 198295,
+      "link": "files",
+      "path": "resources/images/vehicles/img_751.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2668472358,
+      "filesize": 178865,
+      "link": "files",
+      "path": "resources/images/vehicles/img_752.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4153963864,
+      "filesize": 169727,
+      "link": "files",
+      "path": "resources/images/vehicles/img_753.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3204873136,
+      "filesize": 132268,
+      "link": "files",
+      "path": "resources/images/vehicles/img_754.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2290830822,
+      "filesize": 150383,
+      "link": "files",
+      "path": "resources/images/vehicles/img_755.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4093871645,
+      "filesize": 148908,
+      "link": "files",
+      "path": "resources/images/vehicles/img_756.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4149437636,
+      "filesize": 172013,
+      "link": "files",
+      "path": "resources/images/vehicles/img_758.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 490780299,
+      "filesize": 108579,
+      "link": "files",
+      "path": "resources/images/vehicles/img_759.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 178061005,
+      "filesize": 112388,
+      "link": "files",
+      "path": "resources/images/vehicles/img_763.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 870757750,
+      "filesize": 129604,
+      "link": "files",
+      "path": "resources/images/vehicles/img_764.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2374920647,
+      "filesize": 145265,
+      "link": "files",
+      "path": "resources/images/vehicles/img_765.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 253973778,
+      "filesize": 121258,
+      "link": "files",
+      "path": "resources/images/vehicles/img_766.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3440019717,
+      "filesize": 118844,
+      "link": "files",
+      "path": "resources/images/vehicles/img_767.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1241730122,
+      "filesize": 161384,
+      "link": "files",
+      "path": "resources/images/vehicles/img_768.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3073413467,
+      "filesize": 132833,
+      "link": "files",
+      "path": "resources/images/vehicles/img_769.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 727238626,
+      "filesize": 149186,
+      "link": "files",
+      "path": "resources/images/vehicles/img_770.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4222226178,
+      "filesize": 106252,
+      "link": "files",
+      "path": "resources/images/vehicles/img_771.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3555809485,
+      "filesize": 158719,
+      "link": "files",
+      "path": "resources/images/vehicles/img_772.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1208636157,
+      "filesize": 127287,
+      "link": "files",
+      "path": "resources/images/vehicles/img_7727.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1118686881,
+      "filesize": 416084,
+      "link": "files",
+      "path": "resources/images/vehicles/img_aura.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 3750533015,
+      "filesize": 455674,
+      "link": "files",
+      "path": "resources/images/vehicles/img_boomer.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2808745573,
+      "filesize": 1369700,
+      "link": "files",
+      "path": "resources/images/vehicles/img_bugatti_chiron.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1193587776,
+      "filesize": 703910,
+      "link": "files",
+      "path": "resources/images/vehicles/img_bugatti_mistral.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4183968539,
+      "filesize": 817689,
+      "link": "files",
+      "path": "resources/images/vehicles/img_bugatti_veyron.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2016196509,
+      "filesize": 381762,
+      "link": "files",
+      "path": "resources/images/vehicles/img_camrita.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 97376602,
+      "filesize": 414794,
+      "link": "files",
+      "path": "resources/images/vehicles/img_elegant.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2160073405,
+      "filesize": 627633,
+      "link": "files",
+      "path": "resources/images/vehicles/img_koenigsegg_regera.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1558533847,
+      "filesize": 770145,
+      "link": "files",
+      "path": "resources/images/vehicles/img_la_ferrari.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2744533321,
+      "filesize": 1329968,
+      "link": "files",
+      "path": "resources/images/vehicles/img_porsche_911.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 408558887,
+      "filesize": 297176,
+      "link": "files",
+      "path": "resources/images/vehicles/img_punker_tanpin.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 2106132776,
+      "filesize": 395157,
+      "link": "files",
+      "path": "resources/images/vehicles/img_taigan.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 4266110630,
+      "filesize": 728258,
+      "link": "files",
+      "path": "resources/images/vehicles/img_tesla_cybertruck.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 628049282,
+      "filesize": 525847,
+      "link": "files",
+      "path": "resources/images/vehicles/sliva15_calendar.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 1502752012,
+      "filesize": 120576381,
+      "link": "files",
+      "path": "resources/video/video.zip",
+      "rule_file": "base"
+    },
+    {
+      "crc_xxhashct": 857944519,
+      "filesize": 10579202,
+      "link": "files",
+      "path": "textures/br_bp_events.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2162635114,
+      "filesize": 34232,
+      "link": "files",
+      "path": "textures/br_bp_events.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1100644050,
+      "filesize": 2622037,
+      "link": "files",
+      "path": "textures/br_radarmap.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1220905952,
+      "filesize": 40414,
+      "link": "files",
+      "path": "textures/br_radarmap.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2274818404,
+      "filesize": 214751460,
+      "link": "files",
+      "path": "textures/br_tex_01.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 4063288701,
+      "filesize": 1645377,
+      "link": "files",
+      "path": "textures/br_tex_01.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1620573989,
+      "filesize": 70375868,
+      "link": "files",
+      "path": "textures/br_tex_02.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1006056594,
+      "filesize": 206564,
+      "link": "files",
+      "path": "textures/br_tex_02.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 4071531494,
+      "filesize": 16449163,
+      "link": "files",
+      "path": "textures/br_tex_acc_01.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2178246744,
+      "filesize": 111338,
+      "link": "files",
+      "path": "textures/br_tex_acc_01.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2836562180,
+      "filesize": 50603080,
+      "link": "files",
+      "path": "textures/br_tex_cars_01.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 964590236,
+      "filesize": 364349,
+      "link": "files",
+      "path": "textures/br_tex_cars_01.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1595881829,
+      "filesize": 636822,
+      "link": "files",
+      "path": "textures/br_tex_generic.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3895512733,
+      "filesize": 19536,
+      "link": "files",
+      "path": "textures/br_tex_generic.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 547443926,
+      "filesize": 24719579,
+      "link": "files",
+      "path": "textures/br_tex_gui.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 4268004836,
+      "filesize": 180091,
+      "link": "files",
+      "path": "textures/br_tex_gui.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3841646543,
+      "filesize": 160423376,
+      "link": "files",
+      "path": "textures/br_tex_interiors.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 4286085046,
+      "filesize": 365350,
+      "link": "files",
+      "path": "textures/br_tex_interiors.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 151578384,
+      "filesize": 9579180,
+      "link": "files",
+      "path": "textures/br_tex_legacy_smp.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1664499881,
+      "filesize": 210971,
+      "link": "files",
+      "path": "textures/br_tex_legacy_smp.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2012519977,
+      "filesize": 43063558,
+      "link": "files",
+      "path": "textures/br_tex_LOD_01.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 4185162646,
+      "filesize": 230034,
+      "link": "files",
+      "path": "textures/br_tex_LOD_01.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3716001502,
+      "filesize": 170662088,
+      "link": "files",
+      "path": "textures/br_tex_main.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3245202428,
+      "filesize": 1959765,
+      "link": "files",
+      "path": "textures/br_tex_main.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1342165692,
+      "filesize": 4429147,
+      "link": "files",
+      "path": "textures/br_tex_menu.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1530513955,
+      "filesize": 9506,
+      "link": "files",
+      "path": "textures/br_tex_menu.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2924922495,
+      "filesize": 24464187,
+      "link": "files",
+      "path": "textures/br_tex_mobile.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 841945989,
+      "filesize": 358520,
+      "link": "files",
+      "path": "textures/br_tex_mobile.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3124466050,
+      "filesize": 12571298,
+      "link": "files",
+      "path": "textures/br_tex_patent.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3668030427,
+      "filesize": 82401,
+      "link": "files",
+      "path": "textures/br_tex_patent.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 757062107,
+      "filesize": 17547592,
+      "link": "files",
+      "path": "textures/br_tex_racetrack.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1645573435,
+      "filesize": 56501,
+      "link": "files",
+      "path": "textures/br_tex_racetrack.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2014312533,
+      "filesize": 148513628,
+      "link": "files",
+      "path": "textures/br_tex_skins_01.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 382383345,
+      "filesize": 605190,
+      "link": "files",
+      "path": "textures/br_tex_skins_01.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1277657724,
+      "filesize": 4734302,
+      "link": "files",
+      "path": "textures/br_tex_txd.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2053061540,
+      "filesize": 125390,
+      "link": "files",
+      "path": "textures/br_tex_txd.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 778016412,
+      "filesize": 32870776,
+      "link": "files",
+      "path": "textures/br_tex_uzniy.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2099745374,
+      "filesize": 81156,
+      "link": "files",
+      "path": "textures/br_tex_uzniy.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3518476428,
+      "filesize": 1897245,
+      "link": "files",
+      "path": "textures/event_9may_25.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2917628484,
+      "filesize": 3177,
+      "link": "files",
+      "path": "textures/event_9may_25.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2752146204,
+      "filesize": 709185,
+      "link": "files",
+      "path": "textures/Event_BP23_tfs.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3678949711,
+      "filesize": 2287,
+      "link": "files",
+      "path": "textures/Event_BP23_tfs.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 3560567588,
+      "filesize": 115136171,
+      "link": "files",
+      "path": "textures/gui_textures.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2560161670,
+      "filesize": 263549,
+      "link": "files",
+      "path": "textures/gui_textures.astc.bpc.tmb",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 2887330862,
+      "filesize": 39618747,
+      "link": "files",
+      "path": "textures/Level_Garel.astc.bpc",
+      "rule_file": "astc"
+    },
+    {
+      "crc_xxhashct": 1307218616,
+      "filesize": 83203,
+      "link": "files",
+      "path": "textures/Level_Garel.astc.bpc.tmb",
+      "rule_file": "astc"
+    }
+  ],
+  "filesize": 2896549658,
+  "forced_download_ios": false,
+  "forced_download_market": false,
+  "forced_download_pc": false,
+  "forced_download_rustore": false,
+  "forced_download_site": false,
+  "hash_commit": "50213_3bb5d635_1795201046286",
+  "link": "files",
+  "patches": [
+    
+  ]
+}
